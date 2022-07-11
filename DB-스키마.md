@@ -1,1 +1,1 @@
-DB 스키마
+https://dbdiagram.io/d/62c5448e69be0b672cacb0d9
