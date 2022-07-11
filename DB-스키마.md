@@ -2,4 +2,4 @@
 <br/>
 <br/>
 <br/>
-DB 스키마 [링크 바로가기](https://dbdiagram.io/d/62c5448e69be0b672cacb0d9)
+[dbdiagram 바로가기](https://dbdiagram.io/d/62c5448e69be0b672cacb0d9)
