@@ -13,8 +13,8 @@
 * [API][API url]
 * [Architecture Diagram][Architecture Diagram url]
 
-[프로젝트 소개 url]: www.naver.com
-[About url]: www.naver.com
+[프로젝트 소개 url]: https://github.com/plutio1592/Camper/wiki
+[About url]: https://github.com/plutio1592/Camper/wiki
 [worklog url]: https://github.com/plutio1592/Camper/wiki/worklog
 [team rule url]: https://github.com/plutio1592/Camper/wiki/team-rule
 [requirement url]: https://github.com/plutio1592/Camper/wiki/Requirements
