@@ -1,1 +1,1 @@
-[깃북 바로가기](https://donggyu-lee.gitbook.io/undefined/)
+[GitBook 바로가기](https://donggyu-lee.gitbook.io/undefined/)
