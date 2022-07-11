@@ -17,7 +17,7 @@
 [About url]: www.naver.com
 [worklog url]: www.naver.com
 [team rule url]: www.naver.com
-[requirement url]: www.naver.com
+[requirement url]: https://github.com/plutio1592/Camper/wiki/Requirements
 [DB 스키마 url]: www.naver.com
 [wireframe & flowchart url]: www.naver.com
 [API url]: www.naver.com
