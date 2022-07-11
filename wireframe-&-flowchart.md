@@ -1,1 +1,1 @@
-[wireframe](https://www.figma.com/file/jtYVsZCHWmftddbFVjnxFR/Untitled?node-id=0%3A1)
+[wireframe figma 바로가기](https://www.figma.com/file/jtYVsZCHWmftddbFVjnxFR/Untitled?node-id=0%3A1)
