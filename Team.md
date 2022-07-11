@@ -1,3 +1,0 @@
-# worklog
-
-# team rule
