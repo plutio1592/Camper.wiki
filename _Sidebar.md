@@ -13,12 +13,12 @@
 * [API][API url]
 * [Architecture Diagram][Architecture Diagram url]
 
-[프로젝트 소개 url]: 
-[About url]: 
-[worklog url]: 
-[team rule url]: 
-[requirement url]: 
-[DB 스키마 url]: 
-[wireframe & flowchart url]: 
-[API url]: 
-[Architecture Diagram url]: 
+[프로젝트 소개 url]: www.naver.com
+[About url]: www.naver.com
+[worklog url]: www.naver.com
+[team rule url]: www.naver.com
+[requirement url]: www.naver.com
+[DB 스키마 url]: www.naver.com
+[wireframe & flowchart url]: www.naver.com
+[API url]: www.naver.com
+[Architecture Diagram url]: www.naver.com
