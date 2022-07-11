@@ -1,6 +1,5 @@
 # Home
 * [프로젝트 소개][프로젝트 소개 url]
-* [About][About url]
 
 # Team
 * [worklog][worklog url]
