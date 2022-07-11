@@ -8,7 +8,7 @@
 # 기획
 * [requirement][requirement url]
 * [DB 스키마][DB 스키마 url]
-* [wireframe & flowchart][wireframe & flowchart url]
+* [wireframe][wireframe & flowchart url]
 * [API][API url]
 * [Architecture Diagram][Architecture Diagram url]
 
